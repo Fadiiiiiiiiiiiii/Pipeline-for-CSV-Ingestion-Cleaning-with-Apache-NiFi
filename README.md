@@ -138,7 +138,28 @@ cat /home/nifi/customers_clean/customers_valid.csv
 "
 `
 
+# Screenshots :
+Here is our Nifi bucket where our flow will be 
+<img width="1912" height="1081" alt="image" src="https://github.com/user-attachments/assets/571642b9-8056-4803-8d7c-dfb72f8dbddf" />
+
+
+Here the goal is to do the versioning of Nifi flow
 <img width="1917" height="775" alt="image" src="https://github.com/user-attachments/assets/12fa6077-7062-4046-8d9d-13d481c07efb" />
+
+Here is where we first configured the GetFile with the right input directory 
+<img width="1536" height="811" alt="image" src="https://github.com/user-attachments/assets/57e5b6c7-a4be-4a7f-a686-97610af319f0" />
+
+We tried to do a normal Nifi flow first 
+<img width="985" height="769" alt="image" src="https://github.com/user-attachments/assets/b2181ef4-f6c8-4dc6-a37d-8d3ea84dc261" />
+
+Then we've done it for our subject 
+<img width="1914" height="994" alt="image" src="https://github.com/user-attachments/assets/c373d9de-396d-4805-bb2a-7b05f2e1f217" />
+
+Configuration of the GetFile 
+<img width="1630" height="825" alt="image" src="https://github.com/user-attachments/assets/daac70cc-a299-4fee-ad8e-7cda1b3d47ce" />
+
+Our final flow with first the GetFile which continuously ingests CSV files as soon as they appear, if success bytes will go to the QueryRecord through the success relationship then the QueryRecord that will validate and filter the data by using CSVReader to parse incoming records and then with SQL queries validate or not records based on the content of each rows. Finally we have 2 ways, the first one (PutFile_invalid) through the invalid relationship will store all invalid customer records into a dedicated output directory and as for the (PutFile_clean) through the Clean relationship, all validated customer records will also be stored into a dedicated output directory.
+<img width="1330" height="757" alt="image" src="https://github.com/user-attachments/assets/4218f91f-6b90-4fbe-933f-d6f910bfd549" />
 
 
 # Problems encountered : 
