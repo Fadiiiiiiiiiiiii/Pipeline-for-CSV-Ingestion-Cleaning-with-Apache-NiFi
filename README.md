@@ -146,7 +146,7 @@ Here is our Nifi bucket where our flow will be
 Here the goal is to do the versioning of Nifi flow
 <img width="1917" height="775" alt="image" src="https://github.com/user-attachments/assets/12fa6077-7062-4046-8d9d-13d481c07efb" />
 
-Here is where we first configured the GetFile with the right input directory 
+Here is where we first configured the GetFile with the right input directory (to test)
 <img width="1536" height="811" alt="image" src="https://github.com/user-attachments/assets/57e5b6c7-a4be-4a7f-a686-97610af319f0" />
 
 We tried to do a normal Nifi flow first 
