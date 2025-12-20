@@ -1,0 +1,8 @@
+id,username,password,age,email,country,address,phone
+4,bob,short,15,bob@@example.com,US,15 Main Street,999
+5,,NoUsernamePass,25,user5@mail.com,FR,22 Rue Victor Hugo,+33600000000
+6,charlie,VeryStrongPassword,200,charlie@mail.com,FR,18 Boulevard Napoleon,612345678
+7,diana,PasswordOK,22,diana@mail.com,XX,Unknown Road,600000000
+8,marco,Pass1234,40,marco@mail.com,IT,,655443322
+9,lisa,PasswordOK,28,lisa@mail.com,ES,10 Avenue Madrid,
+10,tom,Pwd123,12,tom@mail.com,FR,3 Rue Lille,+33699887766
