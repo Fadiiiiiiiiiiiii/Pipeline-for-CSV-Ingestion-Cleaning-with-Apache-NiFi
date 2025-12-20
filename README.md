@@ -1,4 +1,4 @@
-### Pipeline-for-CSV-Ingestion-Cleaning-with-Apache-NiFi
+## Pipeline-for-CSV-Ingestion-Cleaning-with-Apache-NiFi
 
 # This project demonstrates a complete CSV ingestion, validation and cleaning pipeline built using Nifi and Docker.
 
