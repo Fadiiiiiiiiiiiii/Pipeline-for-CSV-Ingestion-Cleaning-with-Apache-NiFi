@@ -1,1 +1,65 @@
-# Pipeline-for-CSV-Ingestion-Cleaning-with-Apache-NiFi
+### Pipeline-for-CSV-Ingestion-Cleaning-with-Apache-NiFi
+
+# This project demonstrates a complete CSV ingestion, validation and cleaning pipeline built using Nifi and Docker.
+
+The goal is to simulate a realistic Big Data ingestion use case where raw customer data is received and validated which are separated into 2 parts : 
+
+- clean (valid) records
+- invalid (rejected) records
+
+The project focuses on data quality, validation logic, and flow-based processing which are keys challenges in Big Data systems.
+
+# What are the tools we used ? 
+
+For this project, we mostly used : 
+
+ - Apache Nifi for the ingestion, routing and validation
+ - Nifi Registry for the versioning of flows
+ - Docker to containerized deployment
+
+# Why Apache Nifi ?
+
+Apache Nifi is a core for Big Data tool and it is designed for : 
+
+ - visual data flow
+ - ingestion from multiple sources
+ - real time routing and transformation
+
+Nifi is particularly great for data pipelines where validation, filtering and traceability are critical.
+
+# Our project Architecture : 
+
+The pipeline we've followed is : 
+
+1. A CSV file containing customer data which is ingested
+2. Each record is validated using SQL
+3. Valid records are routed to a clean output directory
+4. Invalid records are routed to an invalid output directory
+
+What functions did we use ?
+
+ - GetFile (reads CSV files from an input directory)
+ - QueryRecord (applies validation rules on each record)
+ - PutFile clean (stores valid records)
+ - PutFile invalid (stores invalid records)
+
+# Installation : 
+
+Docker Desktop / PowerShell
+
+# Setup : 
+
+Start Nifi
+
+docker run --name nifi-ece-2025 `
+  -p 8443:8443 `
+  -e NIFI_WEB_HTTPS_PORT=8443 `
+  -e SINGLE_USER_CREDENTIALS_USERNAME=admin `
+  -e SINGLE_USER_CREDENTIALS_PASSWORD=ChangeMe123456! `
+  -d apache/nifi:latest
+
+Access Nifi UI
+
+https://localhost:8443/nifi
+
+
