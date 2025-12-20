@@ -164,7 +164,9 @@ Our final flow with first the GetFile which continuously ingests CSV files as so
 
 # Problems encountered : 
 
-During this project we saw that QueryRecord does not support LENGTH() or REGEXP_LIKE() so we had to use CHAR_LENGTH() and LIKE patterns
+During this project we saw that QueryRecord does not support LENGTH() or REGEXP_LIKE() so we had to use CHAR_LENGTH() and LIKE patterns.
+
+We've also been struggling with the "file already exists" without being able to see them but the problem was that they were invisible (such as ?).
 
 # Conclusion :
 
