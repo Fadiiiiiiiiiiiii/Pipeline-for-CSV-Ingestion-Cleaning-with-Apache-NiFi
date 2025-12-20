@@ -51,12 +51,12 @@ Docker Desktop / PowerShell
 
 Start Nifi
 
-docker run --name nifi-ece-2025 `
-  -p 8443:8443 `
-  -e NIFI_WEB_HTTPS_PORT=8443 `
-  -e SINGLE_USER_CREDENTIALS_USERNAME=admin `
-  -e SINGLE_USER_CREDENTIALS_PASSWORD=ChangeMe123456! `
-  -d apache/nifi:latest
+`docker run --name nifi-ece-2025
+  -p 8443:8443
+  -e NIFI_WEB_HTTPS_PORT=8443
+  -e SINGLE_USER_CREDENTIALS_USERNAME=admin
+  -e SINGLE_USER_CREDENTIALS_PASSWORD=ChangeMe123456!
+  -d apache/nifi:latest`
 
 Access Nifi UI
 
