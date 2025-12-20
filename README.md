@@ -96,7 +96,7 @@ A record is considered as valid if :
 
 # SQL rules :
 
-SELECT *
+`SELECT *
 FROM FLOWFILE
 WHERE
   id IS NOT NULL
@@ -117,4 +117,4 @@ WHERE
   AND address <> ''
   AND phone IS NOT NULL
   AND phone <> ''
-  AND CHAR_LENGTH(phone) >= 10
+  AND CHAR_LENGTH(phone) >= 10`
