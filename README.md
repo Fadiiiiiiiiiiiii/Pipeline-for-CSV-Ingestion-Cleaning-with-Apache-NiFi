@@ -118,3 +118,34 @@ WHERE
   AND phone IS NOT NULL
   AND phone <> ''
   AND CHAR_LENGTH(phone) >= 10`
+
+# Output :
+
+After execution, two directories are generated inside the container:
+
+ - `/home/nifi/customers_clean/customers_valid.csv`
+ - `/home/nifi/customers_bad/customers.csv`
+
+To verifiy : 
+
+`
+docker exec -it nifi-ece-2025 bash -lc "
+echo 'INVALID RECORDS:'
+cat /home/nifi/customers_bad/customers.csv
+echo ''
+echo 'VALID RECORDS:'
+cat /home/nifi/customers_clean/customers_valid.csv
+"
+`
+
+# Problems encountered : 
+
+During this project we saw that QueryRecord does not support LENGTH() or REGEXP_LIKE() so we had to use CHAR_LENGTH() and LIKE patterns
+
+# Conclusion :
+
+This project shows how Apache Nifi can be used to : 
+ - Ingest structured data
+ - aplly validation rules at scale
+ - route clean and invalid data automatically
+ - build reproductible and observable Big Data pipelines
