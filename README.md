@@ -68,4 +68,8 @@ Start Nifi registry
   -p 18080:18080
   -d apache/nifi-registry:latest`
 
+Access registry UI
 
+http://localhost:18080/nifi-registry/
+
+----------------------------------------------------------------------------------
