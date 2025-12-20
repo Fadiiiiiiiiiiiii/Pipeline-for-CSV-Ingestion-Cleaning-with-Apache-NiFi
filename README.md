@@ -73,3 +73,48 @@ Access registry UI
 http://localhost:18080/nifi-registry/
 
 ----------------------------------------------------------------------------------
+
+# What is the content of the CSV ?
+
+The input CSV file represents customer accounts with the following fields : 
+
+id, username, password, age, email, country, address, phone
+
+As the goal is to filter between invalid and valid records we intentionally put both valid and invalid records into the CSV file to test our pipeline.
+
+# Validation Rules : 
+
+A record is considered as valid if :
+ - id is not null and numeric
+ - username is not empty
+ - password contains at least 8 characters
+ - age is between 13 and 120
+ - email contains exactly one "@"
+ - country is one of : FR, US, DE, ES, IT
+ - address is not empty
+ - phone is not empty and has at least 10 characters
+
+# SQL rules :
+
+SELECT *
+FROM FLOWFILE
+WHERE
+  id IS NOT NULL
+  AND CAST(id AS INTEGER) IS NOT NULL
+  AND username IS NOT NULL
+  AND username <> ''
+  AND password IS NOT NULL
+  AND CHAR_LENGTH(password) >= 8
+  AND age IS NOT NULL
+  AND CAST(age AS INTEGER) BETWEEN 13 AND 120
+  AND email IS NOT NULL
+  AND email LIKE '%@%'
+  AND email NOT LIKE '%@@%'
+  AND email NOT LIKE '@%'
+  AND email NOT LIKE '%@'
+  AND country IN ('FR','US','DE','ES','IT')
+  AND address IS NOT NULL
+  AND address <> ''
+  AND phone IS NOT NULL
+  AND phone <> ''
+  AND CHAR_LENGTH(phone) >= 10
