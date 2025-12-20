@@ -175,3 +175,5 @@ This project shows how Apache Nifi can be used to :
  - aplly validation rules at scale
  - route clean and invalid data automatically
  - build reproductible and observable Big Data pipelines
+
+We've learned a lot thanks to Big Data Framework, learning how big entreprise manage their data through distributed systems and how to collect, filter and deliver a very high amount of data files.
