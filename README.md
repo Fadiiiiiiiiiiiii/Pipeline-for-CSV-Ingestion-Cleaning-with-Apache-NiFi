@@ -138,6 +138,9 @@ cat /home/nifi/customers_clean/customers_valid.csv
 "
 `
 
+<img width="1917" height="775" alt="image" src="https://github.com/user-attachments/assets/12fa6077-7062-4046-8d9d-13d481c07efb" />
+
+
 # Problems encountered : 
 
 During this project we saw that QueryRecord does not support LENGTH() or REGEXP_LIKE() so we had to use CHAR_LENGTH() and LIKE patterns
