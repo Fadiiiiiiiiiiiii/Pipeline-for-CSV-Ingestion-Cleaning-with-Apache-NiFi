@@ -62,4 +62,10 @@ Access Nifi UI
 
 https://localhost:8443/nifi
 
+Start Nifi registry
+
+`docker run --name nifi-registry-ece-2025
+  -p 18080:18080
+  -d apache/nifi-registry:latest`
+
 
