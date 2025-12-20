@@ -162,6 +162,8 @@ During this project we saw that QueryRecord does not support LENGTH() or REGEXP_
 
 We've also been struggling with the "file already exists" without being able to see them but the problem was that they were invisible (such as ?).
 
+It was also challenging to set up the validation rules, and we had an issue with certain parameters that caused the flow to enter an infinite loop. 
+
 # Conclusion :
 
 This project shows how Apache Nifi can be used to : 
