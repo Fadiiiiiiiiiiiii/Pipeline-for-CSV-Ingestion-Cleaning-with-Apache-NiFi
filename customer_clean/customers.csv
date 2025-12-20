@@ -1,0 +1,4 @@
+id,username,password,age,email,country,address,phone
+1,validuser,Password123,25,validuser@test.com,FR,1 Rue de Paris,+33612345678
+2,alice,SecretPass9,32,alice@mail.com,DE,5 Berliner Strasse,+491512345678
+3,mario,StrongPwd88,45,mario.rossi@mail.it,IT,10 Via Roma,+39333111222
