@@ -1,6 +1,6 @@
 # Pipeline-for-CSV-Ingestion-Cleaning-with-Apache-NiFi
 
-This project demonstrates a complete CSV ingestion, validation and cleaning pipeline built using Nifi and Docker.
+## This project demonstrates a complete CSV ingestion, validation and cleaning pipeline built using Nifi and Docker.
 
 The goal is to simulate a realistic Big Data ingestion use case where raw customer data is received and validated which are separated into 2 parts : 
 
